@@ -8,6 +8,8 @@
 
 - [CrawlScript/MMClaw](https://github.com/CrawlScript/MMClaw) - **The Ultra-Lightweight, Pure Python Kernel for Multimodal AI Agents.** A minimalist, 100% Pure Python autonomous agent kernel.
   - **Supported Connectors:** Terminal, Telegram, Feishu (飞书), and WhatsApp.
+- [kouyichi/siming](https://github.com/kouyichi/siming) - **Local-first, deterministic personal agent daemon & cross-agent task continuity OS (Python 3.12 + SQLite WAL).** Coordinates conditional deferral across coding agents (Claude Code, Codex, OpenCode, Hermes), night-owl attention governance, deterministic A2 approval cards, and a local web control tower.
+  - **Supported Connectors:** Terminal/CLI, QQ, Feishu (飞书), Local Web Control Tower, and optional iPhone Shortcuts edge relay.
 
 ---
 
